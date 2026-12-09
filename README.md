@@ -1,10 +1,10 @@
 # Hi, I'm Filippo! 👨🏼‍💻
 
-I'm a Maths PhD candidate @ Imperial College London, working at the intersection of stochastic analysis, stochastic PDEs, interacting particle systems, and mathematical questions around modern machine learning.
+I'm an AI Research Scientist @ [Logos Research](https://www.logosresearch.ai/), which I joined full-time in December 2026 while completing my Maths PhD @ Imperial College London. My work sits at the intersection of stochastic analysis, stochastic PDEs, interacting particle systems, and mathematical questions around modern machine learning.
 
 My academic research studies how complex random systems behave in limiting regimes: particle approximations of stochastic fluid equations, zero-noise limits of stochastic regularizations, and universality phenomena in wide neural networks.
 
-Alongside my studies, I also worked part-time in the industry where I built applied ML systems, NLP pipelines and more specifically transformer-based models.
+Before joining Logos, I worked part-time in industry alongside my PhD, building applied ML systems, NLP pipelines and, more specifically, transformer-based models.
 
 ## 🧠 Selected work
 
@@ -39,7 +39,8 @@ Alongside my studies, I also worked part-time in the industry where I built appl
 
 🌐 Website: https://filippogiovagnini.github.io/  
 💼 LinkedIn: https://www.linkedin.com/in/filippo-giovagnini-7881461b6/  
-💻 GitHub: https://github.com/filippogiovagnini
+💻 GitHub: https://github.com/filippogiovagnini  
+📧 Email: f.giovagnini@logosresearch.ai
 
 ---
 
